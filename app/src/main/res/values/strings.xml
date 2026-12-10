@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">BYD Hotspot Wifi</string>
+    <string name="app_subtitle">BYD ATTO 3 • DiLink 3.0 Hotspot</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">แชร์ Hotspot</string>
+    <string name="nav_library">โปรไฟล์ Wi-Fi</string>
+
+    <!-- First-launch ADB Dialog -->
+    <string name="adb_popup_title">อนุญาต ADB Debugging</string>
+    <string name="adb_popup_allow">อนุญาต (Allow ADB)</string>
+    <string name="adb_popup_skip">ข้ามไปก่อน</string>
+
+    <!-- Background Service Notification -->
+    <string name="hotspot_channel_name">สถานะการแชร์ Hotspot</string>
+    <string name="hotspot_channel_desc">แสดงสถานะ Hotspot, จำนวนอุปกรณ์ที่เชื่อมต่อ และตัวนับถอยหลัง 20 นาทีแบบเงียบ</string>
+    <string name="hotspot_action_stop">ปิด Hotspot</string>
+</resources>

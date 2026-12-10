@@ -1,0 +1,6 @@
+{
+  "name": "BYD Hotspot Wifi",
+  "description": "Wi-Fi Hotspot QR sharing and DiLink 3.0 ADB debugging utility for BYD ATTO 3",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

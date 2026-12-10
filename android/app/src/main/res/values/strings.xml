@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">byd hotspot wifi</string>
+    <string name="title_activity_main">byd hotspot wifi</string>
+    <string name="package_name">com.hotspot.wifi</string>
+    <string name="custom_url_scheme">com.hotspot.wifi</string>
+</resources>
